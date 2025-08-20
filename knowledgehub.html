@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Techbusinesslive</title>
+     <link rel="shortcut icon" href="https://techbusinesslive.com/wp-content/uploads/2021/07/tbl-fav-32.png" type="image/x-icon" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Lexend+Deca&display=swap');
+
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: content-box;
+      font-family: 'Lexend Deca', 'Helvetica Neue', Helvetica, sans-serif;
+    }
+
+    body {
+      background-color: #ffffff;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 1200px;
+      margin: 0 auto;
+      padding: 0;
+    }
+
+    /* Header */
+    .header-banner {
+      padding: 20px 0;
+      background-color: #fff;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .logo-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 1165px;
+        margin: 0 auto;
+       padding: 0 15px;
+    }
+
+    .logo {
+      width: 150px;
+      height: auto;
+      transition: transform 0.3s ease;
+    }
+
+   
+    .right-logo {
+      width: 150px;
+      height: auto;
+      transition: transform 0.3s ease;
+    }
+
+   
+
+    /* Hero Section */
+    .hero {
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      width: 100%;
+      min-height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+     background: radial-gradient(circle at center, #2c2c2c 0%, #000000 100%);
+
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 40px 0;
+      text-align: center;
+      width: 1200px;
+    }
+
+    .hero h1 {
+      color: #ffffff;
+      font-size: clamp(24px, 4vw, 42px);
+      font-weight: 700;
+      width: 1000px;
+      margin: 0 auto;
+      line-height: 1.3;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+
+    /* Content Section */
+   .content-section {
+  padding: 60px 0;
+  background-color: white;
+  width: 100%; /* Make it span full width */
+  display: flex;
+  justify-content: center;
+}
+
+.content-container {
+  width: 100%;
+  max-width: 1200px; /* Limit max width on large screens */
+  padding: 0 20px; /* Add side padding for mobile */
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.content-text {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #333;
+  margin-bottom: 30px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.content-text strong {
+  color: #000000;
+  font-weight: 700;
+}
+
+.highlight-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #000000;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.cta-text {
+  font-size: 18px;
+  color: #333;
+  font-weight: 500;
+}
+
+.cta-text strong {
+  color: #000000;
+}
+
+/* Add responsive styles */
+@media screen and (max-width: 768px) {
+  .content-text {
+    width: 100%;
+    font-size: 16px;
+    line-height: 1.6;
+    padding: 0 10px;
+  }
+
+  .highlight-text {
+    font-size: 18px;
+  }
+
+  .cta-text {
+    font-size: 16px;
+  }
+}
+
+
+    
+
+    /* Tab Navigation Styles */
+    .tab-navigation {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      padding: 40px 0 20px 0;
+      background-color: white;
+    }
+
+    .tab-container {
+      display: flex;
+      gap: 0;
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+          }
+
+    .tab-button {
+      background-color: #000000;
+      color: #ffffff;
+      border: none;
+      padding: 15px 35px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      position: relative;
+      min-width: 140px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .tab-button:first-child {
+      border-radius: 25px 0 0 25px;
+    }
+
+    .tab-button:last-child {
+      border-radius: 0 25px 25px 0;
+    }
+
+    .tab-button:hover {
+      background-color: #333333;
+      color: white;
+      
+    }
+
+    .tab-button.active {
+      background-color: #ffffff;
+      color: #000000;
+      box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+      border-bottom: 3px solid #ff0000;
+    }
+
+    /* Card Section */
+    .card-section {
+      padding: 40px 0 60px 0;
+      background-color: #f8f9fa;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+
+    .card-container {
+      display: none;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      width: 1400px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .card-container.active {
+      display: grid;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    }
+
+    .card-image {
+      height: 200px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .card-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .card-image:hover img {
+      transform: scale(1.05);
+    }
+
+    .card-content {
+      padding: 25px;
+      text-align: center;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card-title {
+      font-size: 18px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #333;
+      line-height: 1.4;
+      flex-grow: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 60px;
+      transition: color 0.3s ease;
+    }
+
+  
+
+   .cta-button {
+  display: inline-block;
+  padding: 12px 30px;
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Default ↗ */
+.cta-button::before,
+.cta-button::after {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.cta-button:hover::after {
+  font-weight: 800;
+   font-size: 25px;
+  content: '→';
+  right: 54px;
+  opacity: 1;
+  transform: translateY(-50%) translateX(4px); /* slide effect */
+}
+
+.cta-button:hover {
+  background-color: #ffffff;
+  color: #000000;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 28px 0;
+      border-top: 1px solid #e0e0e0;
+      font-size: 14px;
+      color: #5d5b5b;
+      background-color: #fff;
+      box-shadow: 0 -5px 10px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      display: flex;
+      justify-content: center;
+    }
+
+    footer .container {
+      width: 1200px;
+    }
+
+    footer p {
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: #1a73e8;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    footer a:hover {
+      color: #0d47a1;
+      text-decoration: underline;
+    }
+
+  .badge-container {
+  text-align: left;
+  margin-bottom: 30px;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #000000;
+  color: white;
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 20px;
+  margin-right: 6px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.sub-heading {
+  font-size: 16px;
+  font-weight: 900;
+  color: #555;
+  margin-bottom: 4px;
+  transition: color 0.3s ease;
+}
+
+    /* Responsive Styles */
+    @media (max-width: 1199px) {
+      .container, .logo-container, .hero-content, .content-container {
+        width: 100%;
+        padding: 0 15px;
+      }
+      
+      .content-text {
+        width: 100%;
+        max-width: 900px;
+      }
+      
+      .card-container {
+        width: 100%;
+        max-width: 1400px;
+        padding: 0 15px;
+      }
+      
+      .hero h1 {
+        font-size: 38px;
+        width: 100%;
+        max-width: 1000px;
+      }
+
+      .content-text {
+        font-size: 17px;
+      }
+
+      .highlight-text {
+        font-size: 19px;
+      }
+
+      .cta-text {
+        font-size: 17px;
+      }
+    }
+
+    @media (max-width: 991px) {
+      .container, .logo-container, .hero-content, .content-container, .card-container {
+        width: 100%;
+        padding: 0 20px;
+      }
+      
+      .logo, .right-logo {
+        width: 120px;
+      }
+      
+      .hero {
+        min-height: 250px;
+      }
+      
+      .hero h1 {
+        font-size: 32px;
+        width: 100%;
+      }
+
+     
+
+      .content-text {
+        font-size: 16px;
+        width: 100%;
+      }
+
+      .highlight-text {
+        font-size: 18px;
+      }
+
+      .cta-text {
+        font-size: 16px;
+      }
+      
+      .card-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+      }
+      
+      .card-section {
+        padding: 50px 0;
+      }
+
+      .tab-button {
+        padding: 12px 25px;
+        font-size: 14px;
+        min-width: 120px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .container, .logo-container, .hero-content, .content-container, .card-container {
+        width: 100%;
+        padding: 0 20px;
+      }
+      
+      .logo-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+      }
+      
+      .logo, .right-logo {
+        width: 150px;
+      }
+      
+      .hero {
+        min-height: 200px;
+      }
+      
+      .hero h1 {
+        font-size: 28px;
+        width: 100%;
+      }
+
+   
+
+      .content-text {
+        font-size: 16px;
+        line-height: 1.6;
+        width: 100%;
+      }
+
+      .highlight-text {
+        font-size: 18px;
+      }
+
+      .cta-text {
+        font-size: 16px;
+      }
+      
+      .card-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      
+      .card-section {
+        padding: 40px 0;
+      }
+
+      .tab-container {
+        flex-direction: row;
+        border-radius: 20px;
+      }
+
+      .tab-button {
+        padding: 12px 20px;
+        font-size: 14px;
+        min-width: 100px;
+      }
+
+      .tab-button:first-child {
+        border-radius: 20px 0 0 20px;
+      }
+
+      .tab-button:last-child {
+        border-radius: 0 20px 20px 0;
+      }
+    }
+
+    @media (max-width: 575px) {
+      .header-banner {
+        padding: 15px 0;
+      }
+      
+      .container, .logo-container, .hero-content, .content-container, .card-container {
+        width: 100%;
+        padding: 0 15px;
+      }
+      
+      .logo-container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+      }
+      
+      .logo, .right-logo {
+        width: 70px;
+      }
+      
+      .hero {
+        min-height: 180px;
+      }
+      
+      .hero-content {
+        padding: 30px 15px;
+      }
+      
+      .hero h1 {
+        font-size: 24px;
+        line-height: 1.2;
+        width: 100%;
+      }
+
+     
+
+      .content-text {
+        font-size: 15px;
+        line-height: 1.6;
+        width: 100%;
+      }
+
+      .highlight-text {
+        font-size: 16px;
+      }
+
+      .cta-text {
+        font-size: 15px;
+      }
+      
+      .card-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      
+      .card {
+        margin-bottom: 0;
+      }
+      
+      .card-content {
+        padding: 20px;
+      }
+      
+      .card-title {
+        font-size: 16px;
+        min-height: 50px;
+      }
+      
+      .cta-button {
+        padding: 10px 25px;
+        font-size: 13px;
+      }
+      
+      .card-section {
+        padding: 30px 0;
+      }
+      
+      footer {
+        padding: 25px 0;
+        font-size: 13px;
+      }
+
+      .tab-button {
+        padding: 10px 15px;
+        font-size: 12px;
+        min-width: 80px;
+        letter-spacing: 0.3px;
+      }
+    }
+
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <div class="header-banner">
+    <div class="logo-container">
+      <img src="https://techbusinesslive.cloud/redhat/images/techbusinesslive-logo-1.png" alt="Businessscale Logo" class="logo" />
+      <img src="https://techbusinesslive.cloud/redhat/images/redhat-logo-2.png" alt="Signdesk Logo" class="logo right-logo" />
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Powering Innovation with Open Source Solutions</h1>
+    </div>
+  </div>
+
+  <!-- Content Section -->
+  <section class="content-section">
+    <div class="content-container">
+      <div class="content-text">
+        Red Hat is the world's leading provider of enterprise open source solutions, delivering high-performance, secure, and scalable technologies for hybrid cloud, Linux, containers, and automation.
+        <br><br>
+        With a community-driven approach, Red Hat helps organizations innovate <strong>faster, optimize costs, and future-proof their IT infrastructure</strong>. From the data center to the edge, Red Hat's trusted platforms—<strong>Red Hat Enterprise Linux (RHEL), Red Hat OpenShift, and Red Hat Ansible Automation</strong>—<strong>empower businesses to transform and thrive in the digital era.</strong>
+      </div>
+      <div class="highlight-text">Ready to transform your IT?</div>
+      <div class="cta-text"><strong>Dive deeper into RHEL, OpenShift, or Ansible, and see how Red Hat can power your success.</strong></div>
+    </div>
+  </section>
+
+  <!-- Tab Navigation -->
+  <section class="tab-navigation">
+    <div class="tab-container">
+      <button class="tab-button active" onclick="showTab('rhel', this)">RHEL</button>
+      <button class="tab-button" onclick="showTab('openshift', this)">OpenShift</button>
+      <button class="tab-button" onclick="showTab('ansible', this)">Ansible</button>
+    </div>
+  </section>
+
+  <!-- Card Section -->
+  <section class="card-section">
+    <!-- RHEL Cards -->
+    <div class="card-container active" id="rhel-cards">
+      <div class="card">
+        <div class="card-image">
+          <a href="https://techbusinesslive.cloud/red_hat/power_of_rhel_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/power_Of_rhel.jpg" alt="RHEL Enterprise Security">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">RHEL</span>
+          </div>
+          <h4 class="sub-heading"></h4>
+          <h2 class="card-title">Unleash Flexibility, Stability, and Support with Red Hat Enterprise Linux</h2>
+          <a target="_blank" href="https://techbusinesslive.cloud/red_hat/power_of_rhel_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+
+       <!-- RHEL Cards2 -->
+      <div class="card">
+        <div class="card-image">
+          <a href="https://techbusinesslive.cloud/red_hat/pa-simplify_rhel_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/pa-simplify.webp" alt="RHEL Performance">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">RHEL</span>
+          </div>
+          <h4 class="sub-heading"></h4>
+          <h2 class="card-title">Simplify Cloud Security with Red Hat and Microsoft</h2>
+          <a target="_blank" href="https://techbusinesslive.cloud/red_hat/pa-simplify_rhel_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+
+       <!-- RHEL Cards3-->
+      <div class="card">
+        <div class="card-image">
+          <a href="https://techbusinesslive.cloud/red_hat/pa-insights_rhel_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/pa-insights.jpg" alt="RHEL Compliance">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">RHEL</span>
+          </div>
+         
+          <h2 class="card-title">Effectively Manage AWS Cloud Environments with Red Hat Insights</h2>
+          <a target="_blank" href="https://techbusinesslive.cloud/red_hat/pa-insights_rhel_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+ <!-- RHEL Cards4 -->
+      <div class="card">
+        <div class="card-image">
+          <a href="https://techbusinesslive.cloud/red_hat/li-solve-challenges_rhel_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/li-solve-challenges.jpg" alt="RHEL Support">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">RHEL</span>
+          </div>
+          <h4 class="sub-heading"></h4>
+          <h2 class="card-title">Solve Business and IT Challenges with Red Hat Enterprise Linux 10</h2>
+          <a target="_blank" href="https://techbusinesslive.cloud/red_hat/li-solve-challenges_rhel_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- OpenShift Cards -->
+    <div class="card-container" id="openshift-cards">
+       <!-- OpenShift Cards1 -->
+      <div class="card">
+        <div class="card-image">
+          <a href="https://techbusinesslive.cloud/red_hat/cl-openshift_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/cl-openshift.webp" alt="OpenShift Kubernetes">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">OpenShift</span>
+          </div>
+          <h4 class="sub-heading"></h4>
+          <h2 class="card-title">Accelerate Application Modernization with Red Hat OpenShift</h2>
+          <a target="_blank" href="https://techbusinesslive.cloud/red_hat/cl-openshift_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+ <!-- OpenShift Cards2 -->
+      <div class="card">
+        <div class="card-image">
+          <a href="https://techbusinesslive.cloud/red_hat/cl-advanced_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/cl-advanced.jpg" alt="OpenShift DevOps">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">OpenShift</span>
+          </div>
+          <h4 class="sub-heading"></h4>
+          <h2 class="card-title">Strengthen Kubernetes Security Across Build, Deploy, and Runtime</h2>
+          <a target="_blank" href="https://techbusinesslive.cloud/red_hat/cl-advanced_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+ <!-- OpenShift Cards3 -->
+      <div class="card">
+        <div class="card-image">
+          <a href="https://techbusinesslive.cloud/red_hat/cl-5-benefits_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/cl-5-benefits.webp" alt="OpenShift Hybrid Cloud">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">OpenShift</span>
+          </div>
+          <h4 class="sub-heading"> </h4>
+          <h2 class="card-title">Streamline IT Operations with a Unified Application Platform</h2>
+          <a target="_blank" href="https://techbusinesslive.cloud/red_hat/cl-5-benefits_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+ <!-- OpenShift Cards4 -->
+      <div class="card">
+        <div class="card-image">
+          <a href="https://techbusinesslive.cloud/red_hat/is-scale-innovation_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/is-scale-innovation.webp" alt="OpenShift AI/ML">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">OpenShift</span>
+          </div>
+          <h4 class="sub-heading"></h4>
+          <h2 class="card-title">Scale Innovation and Drive Value at the Edge</h2>
+          <a target="_blank" href="https://techbusinesslive.cloud/red_hat/is-scale-innovation_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ansible Cards -->
+    <div class="card-container" id="ansible-cards">
+      <div class="card">
+        <div class="card-image">
+          <a href="https://techbusinesslive.cloud/red_hat/ma-automation-architect_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/ma-automation.jpg" alt="Ansible Automation">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">Ansible</span>
+          </div>
+          <h4 class="sub-heading"></h4>
+          <h2 class="card-title">Lead Your Organization Toward End-to-End Automation</h2>
+          <a target="_blank" href="https://techbusinesslive.cloud/red_hat/ma-automation-architect_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">
+          <a href="http://techbusinesslive.cloud/red_hat/ma-simplify-it-infrastructure_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/ma-simplify-it.jpg" alt="Ansible Configuration">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">Ansible</span>
+          </div>
+          <h4 class="sub-heading"></h4>
+          <h2 class="card-title">Simplify IT Infrastructure with Automation</h2>
+          <a target="_blank" href="http://techbusinesslive.cloud/red_hat/ma-simplify-it-infrastructure_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">
+          <a href="https://techbusinesslive.cloud/red_hat/ma-innovate-with-automation_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/ma-innovate.webp" alt="Ansible Security">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">Ansible</span>
+          </div>
+          <h4 class="sub-heading"></h4>
+          <h2 class="card-title">Drive Innovation and Efficiency Across Your Enterprise with Automation</h2>
+          <a target="_blank" href="https://techbusinesslive.cloud/red_hat/ma-innovate-with-automation_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-image">
+          <a href="https://techbusinesslive.cloud/red_hat/ve-cost-human-error-advantage-security_lp.html" target="_blank">
+            <img src="https://techbusinesslive.cloud/red_hat/images/ve-cost-human.webp" alt="Ansible Network">
+          </a>  
+        </div>
+        <div class="card-content">
+          <div class="badge-container">
+            <span class="badge">Ansible</span>
+          </div>
+          <h4 class="sub-heading"></h4>
+          <h2 class="card-title">Reduce Human Error and Strengthen Your Security with Automation</h2>
+          <a target="_blank" href="https://techbusinesslive.cloud/red_hat/ve-cost-human-error-advantage-security_lp.html" class="cta-button">Download Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+     <p>Copyright © 2025 Techbusinesslive</p>
+      <p>If you would like to change your communication preferences <a href="mailto:info@techbusinesslive.com">click here</a>.</p>
+    </div>
+  </footer>
+
+  <script>
+    function showTab(tabName, clickedButton) {
+      // Remove active class from all tab buttons
+      const tabButtons = document.querySelectorAll('.tab-button');
+      tabButtons.forEach(button => button.classList.remove('active'));
+      
+      // Hide all card containers
+      const cardContainers = document.querySelectorAll('.card-container');
+      cardContainers.forEach(container => container.classList.remove('active'));
+      
+      // Add active class to clicked tab button
+      if (clickedButton) {
+        clickedButton.classList.add('active');
+      } else {
+        // For initialization, add active to the first button
+        const firstButton = document.querySelector('.tab-button');
+        if (firstButton) firstButton.classList.add('active');
+      }
+      
+      // Show corresponding card container
+      const targetContainer = document.getElementById(tabName + '-cards');
+      if (targetContainer) {
+        targetContainer.classList.add('active');
+      }
+    }
+
+    // Initialize the first tab as active on page load
+    document.addEventListener('DOMContentLoaded', function() {
+      showTab('rhel');
+    });
+  </script>
+</body>
+</html>
